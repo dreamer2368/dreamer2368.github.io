@@ -111,14 +111,6 @@ keywords = {Data-driven modeling, Reduced-order modeling, Latent space dynamics 
 abstract = {Accurately solving partial differential equations (PDEs) is essential across many scientific disciplines. However, high-fidelity solvers can be computationally prohibitive, motivating the development of reduced-order models (ROMs). Recently, Latent Space Dynamics Identification (LaSDI) was proposed as a data-driven, non-intrusive ROM framework. LaSDI compresses the training data via an autoencoder and learns user-specified ordinary differential equations (ODEs) governing the latent dynamics, enabling rapid predictions for unseen parameters. While LaSDI has produced effective ROMs for numerous problems, the autoencoder must simultaneously reconstruct the training data and satisfy the imposed latent dynamics. These are often competing objectives which limit accuracy, particularly for complex or high-frequency phenomena. To address this limitation, we propose multi-stage Latent Space Dynamics Identification (mLaSDI). With mLaSDI, we train LaSDI sequentially in stages. After training the initial autoencoder, we train additional decoders which map the latent trajectories to residuals from previous stages. This staged residual learning, combined with periodic activation functions, enables recovery of high-frequency content without sacrificing interpretability of the latent dynamics. We further provide an error decomposition separating autoencoder and latent dynamics contributions, and prove that additional training stages cannot increase the training residual. Numerical experiments on a multiscale oscillating system, unsteady wake flow, and the 1D-1V Vlasov equation demonstrate that mLaSDI achieves significantly lower reconstruction and prediction errors, while requiring less training time and reduced hyperparameter tuning compared to standard LaSDI.}
 }
 
-@misc{choi2025definingfoundationmodelscomputational,
-  abbr = {CSE},
-  title={Rigor Over Hype: What Foundation Model Should Mean in Computational Science}, 
-  author={Youngsoo Choi and Siu Wun Cheung and Youngkyu Kim and Ping-Hsuan Tsai and Alejandro N. Diaz and Ivan Zanardi and Seung Whan Chung and Dylan Matthew Copeland and Coleman Kendrick and William Anderson and Traian Iliescu and Matthias Heinkenschloss},
-  year={2026},
-  journal={Computing in Science and Engineering},
-}
-
 @article{Chung2025crs,
   abbr = {PSST},
 	author={Chung, Seung Whan and Oliver, Todd A and Raja, Laxminarayan L and Moser, Robert D},
@@ -216,14 +208,6 @@ html = {https://www.sciencedirect.com/science/article/pii/S0045782524002974},
 author = {Seung Whan Chung and Youngsoo Choi and Pratanu Roy and Thomas Moore and Thomas Roy and Tiras Y. Lin and Du T. Nguyen and Christopher Hahn and Eric B. Duoss and Sarah E. Baker},
 keywords = {Reduced order model, E-pilot, Domain decomposition, Stokes flow, Poisson equation, Scalable physics simulator},
 abstract = {Numerous cutting-edge scientific technologies originate at the laboratory scale, but transitioning them to practical industry applications is a formidable challenge. Traditional pilot projects at intermediate scales are costly and time-consuming. An alternative, the pilot-scale model, relies on high-fidelity numerical simulations, but even these simulations can be computationally prohibitive at larger scales. To overcome these limitations, we propose a scalable, physics-constrained reduced order model (ROM) method. The ROM identifies critical physics modes from small-scale unit components, projecting governing equations onto these modes to create a reduced model that retains essential physics details. We also employ Discontinuous Galerkin Domain Decomposition (DG-DD) to apply ROM to unit components and interfaces, enabling the construction of large-scale global systems without data at such large scales. This method is demonstrated on the Poisson and Stokes flow equations, showing that it can solve equations about 15–40 times faster with only ∼ 1% relative error. Furthermore, ROM takes one order of magnitude less memory than the full order model, enabling larger scale predictions at a given memory limitation.}
-}
-
-@article{Tsai2023,
-  title={Accelerating kinetic simulations of electrostatic plasmas with reduced-order modeling},
-  author={Tsai, Ping-Hsuan and Chung, Seung Whan and Ghosh, Debojyoti and Loffeld, John and Choi, Youngsoo and Belof, Jonathan L},
-  journal={arXiv preprint arXiv:2310.18493},
-  html = {https://arxiv.org/abs/2310.18493},
-  year={2023}
 }
 
 @article{Chung2022,
